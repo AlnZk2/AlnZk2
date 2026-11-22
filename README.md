@@ -17,6 +17,11 @@
   <img src="https://img.shields.io/badge/Área-Tecnologia%20e%20Criatividade-5420A5?style=for-the-badge"/>
 </p>
 
+<p align="center">
+  <a href="#-versão-em-português">🇧🇷 Português</a> •
+  <a href="#-english-version">🇺🇸 English</a>
+</p>
+
 ---
 
 # 🇧🇷 Versão em Português
@@ -35,6 +40,7 @@ Minha atuação transita entre o desenvolvimento back-end e web, automação de 
 |:---:|---|:---:|:---:|
 | **WayUp** | Aplicação web focada em geolocalização e segurança. Monitora trajetos em tempo real, emite alertas automáticos de proximidade e permite o acompanhamento compartilhado entre usuários.<br><br>**Palavras-chave:** `Geolocalização` `Tempo Real` `Segurança` `Web` | HTML · CSS · JavaScript | [Acessar](https://github.com/DEVAlnZk2/Projeto_WayUp) |
 | **BillyBot** | Chatbot para Discord voltado a mesas e campanhas de RPG. Implementa simulação de NPCs com árvores de diálogo estruturadas e interativas para enriquecer a imersão narrativa.<br><br>**Palavras-chave:** `Automação` `Chatbot` `Discord API` `Árvore de Decisão` `RPG` | Python | [Acessar](https://github.com/DEVAlnZk2/BillyBot) |
+| **Protocolo Holloway** | Protótipo experimental inspirado em *Watch Dogs* que simula uma central de monitoramento e intrusão. Integra captura de webcam (CFTV), áudio assíncrono e automação de múltiplas janelas pop-up simultâneas.<br><br>**Palavras-chave:** `Visão Computacional` `Multithreading` `Simulação` `Automação` `Multimídia` | Python | [Acessar](https://github.com/AlnZk2/Protocolo_Holloway) |
 
 ---
 
@@ -47,9 +53,9 @@ Minha atuação transita entre o desenvolvimento back-end e web, automação de 
 ## Tecnologias e ferramentas
 
 * **Linguagens & Web:** Python, JavaScript, HTML5, CSS3
-* **Ambiente & Versionamento:** GitHub, Visual Studio Code, VirtualBox (Linux/Windows)
+* **Ambiente & Versionamento:** GitHub, Visual Studio Code, VirtualBox (Linux/Windows), Ollama
 * **Edição Audiovisual & Design:** CapCut, Canva
-* **Inteligência Artificial (Produtividade & Arte):** ChatGPT, Claude, Gemini, Pavo AI, Ollama
+* **Inteligência Artificial (Produtividade & Arte):** ChatGPT, Claude, Gemini, Pavo AI
 
 ---
 
@@ -88,6 +94,7 @@ My work spans across back-end and web development, task automation, video editin
 |:---:|---|:---:|:---:|
 | **WayUp** | Geolocation-based web application focused on route tracking and safety. Monitors paths in real time, triggers proximity alerts, and enables live location sharing between users.<br><br>**Keywords:** `Geolocation` `Real-Time` `Safety` `Web` | HTML · CSS · JavaScript | [View Repository](https://github.com/DEVAlnZk2/Projeto_WayUp) |
 | **BillyBot** | Discord chatbot designed for tabletop RPG campaigns. Features NPC simulation powered by structured, interactive dialogue trees to enhance narrative immersion.<br><br>**Keywords:** `Automation` `Chatbot` `Discord API` `Dialogue Trees` `RPG` | Python | [View Repository](https://github.com/DEVAlnZk2/BillyBot) |
+| **Protocolo Holloway** | Experimental prototype inspired by *Watch Dogs* simulating a monitoring and intrusion hub. Integrates webcam capture (CCTV), asynchronous audio, and concurrent pop-up window automation.<br><br>**Keywords:** `Computer Vision` `Multithreading` `Simulation` `Automation` `Multimedia` | Python | [View Repository](https://github.com/AlnZk2/Protocolo_Holloway) |
 
 ---
 
