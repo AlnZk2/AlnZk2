@@ -1,4 +1,3 @@
- 
 <!-- ============================================== -->
 <!--                  BANNER                        -->
 <!-- ============================================== -->
@@ -7,10 +6,10 @@
   <img src="./assets/Cyberpunk AlnZk2 sob a Lua Roxa.png" width="100%" alt="AlnZk2 Banner">
 </p>
 
-#  AlnZk2 | Desenvolvedor & Criador Digital
+# AlnZk2 | Desenvolvedor & Criador Digital
 
 <p align="center">
-  <strong> Desenvolvedor |  Criador Digital |  Editor de Vídeo</strong>
+  <strong>Desenvolvedor | Criador Digital | Editor de Vídeo</strong>
 </p>
 
 <p align="center">
@@ -22,161 +21,111 @@
 
 # 🇧🇷 Versão em Português
 
-##  Sobre mim
+## Sobre mim
 
-Olá! Sou **Alan Campanhol e Silva**, conhecido também como **AlnZk2**, estudante do 2° semestre de **Sistemas de Informação** pela Antonio Meneghetti Faculdade (AMF), entusiasta da tecnologia e apaixonado por desenvolvimento, criatividade e inovação.
+Olá! Sou **Alan Campanhol e Silva** (**AlnZk2**), estudante do 2° semestre de **Sistemas de Informação** na Antonio Meneghetti Faculdade (AMF). Sou apaixonado por transformar ideias em aplicações funcionais, unindo lógica de programação, criatividade e produção audiovisual.
 
-Gosto de transformar ideias em projetos reais, explorar novas tecnologias e desenvolver soluções que unam funcionalidade e criatividade.
-
-Minha jornada envolve diferentes áreas do universo digital, desde o desenvolvimento de aplicações e automações até a produção audiovisual e a criação de imagens com Inteligência Artificial.
-
-###  O que faço
-
--  **Desenvolvimento:** criação de projetos utilizando Python, JavaScript e tecnologias Web.
--  **Chatbots e automação:** desenvolvimento de ferramentas e experiências interativas, como o BillyBot.
--  **Projetos Web:** participação no desenvolvimento de aplicações e soluções digitais.
--  **Edição de vídeo:** produção e edição de conteúdo audiovisual.
--  **Inteligência Artificial:** criação de imagens, conceitos visuais e experimentações artísticas com IA.
--  **Criatividade e RPG:** desenvolvimento de universos fictícios, narrativas e projetos relacionados a RPGs.
+Minha atuação transita entre o desenvolvimento back-end e web, automação de tarefas, edição de vídeo e experimentações visuais com Inteligência Artificial.
 
 ---
 
-##  Tecnologias e ferramentas
+## Projetos em destaque
 
-###  Linguagens e desenvolvimento
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,javascript,html,css" />
-</p>
-
-###  Ferramentas e ambiente de desenvolvimento
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,virtualbox" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-</p>
-
-###  Edição audiovisual e design
-
-<p align="left">
-  <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-</p>
-
-###  Inteligência Artificial
-
-<p align="left">
-  <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pavo_AI-5420A5?style=for-the-badge&logoColor=white" />
-</p>
-
----
-
-##  Projetos em destaque
-
-| Projeto | Descrição | Tecnologias | Repositório |
+| Projeto | Descrição & Palavras-chave | Tecnologias | Repositório |
 |:---:|---|:---:|:---:|
-|  **WayUp** | Aplicação web de geolocalização que monitora trajetos, emite alertas de proximidade e permite acompanhar pessoas em tempo real. | HTML · CSS · JavaScript | [Acessar](https://github.com/DEVAlnZk2/Projeto_WayUp) |
-|  **BillyBot** | Chatbot para Discord voltado a RPG, com simulação de NPCs e diálogos interativos para enriquecer campanhas. | Python | [Acessar](https://github.com/DEVAlnZk2/BillyBot) |
+| **WayUp** | Aplicação web focada em geolocalização e segurança. Monitora trajetos em tempo real, emite alertas automáticos de proximidade e permite o acompanhamento compartilhado entre usuários.<br><br>**Palavras-chave:** `Geolocalização` `Tempo Real` `Segurança` `Web` | HTML · CSS · JavaScript | [Acessar](https://github.com/DEVAlnZk2/Projeto_WayUp) |
+| **BillyBot** | Chatbot para Discord voltado a mesas e campanhas de RPG. Implementa simulação de NPCs com árvores de diálogo estruturadas e interativas para enriquecer a imersão narrativa.<br><br>**Palavras-chave:** `Automação` `Chatbot` `Discord API` `Árvore de Decisão` `RPG` | Python | [Acessar](https://github.com/DEVAlnZk2/BillyBot) |
 
 ---
 
-##  Além do código
+## Participações e Eventos
 
-A tecnologia não é minha única forma de expressão.
+* **Hackathon Coderace 2026 — Projeto ProCampo:** Atuei no desenvolvimento **Back-End** da plataforma *ProCampo*, uma aplicação web projetada para conectar produtores rurais e trabalhadores do campo, funcionando como uma rede profissional ("LinkedIn") voltada exclusivamente para o setor do agronegócio.
 
-Também trabalho com edição de vídeo, criação visual utilizando Inteligência Artificial e desenvolvimento de conceitos artísticos.
+---
 
-Tenho interesse especial por:
+## Tecnologias e ferramentas
 
--  RPGs e Jogos Digitais.
--  Cultura audiovisual e edição.
--  Arte digital.
--  Experimentação criativa e novas tecnologias.
+* **Linguagens & Web:** Python, JavaScript, HTML5, CSS3
+* **Ambiente & Versionamento:** GitHub, Visual Studio Code, VirtualBox (Linux/Windows)
+* **Edição Audiovisual & Design:** CapCut, Canva
+* **Inteligência Artificial (Produtividade & Arte):** ChatGPT, Claude, Gemini, Pavo AI, Ollama
+
+---
+
+## Formação e Competências Acadêmicas
+
+**Bacharelado em Sistemas de Informação** — *Antonio Meneghetti Faculdade (AMF)*
+
+* **1º Semestre:** Fundamentos de Sistemas de Informação, Laboratório de Algoritmos, Pensamento Computacional.
+* **2º Semestre:** Sistemas de Informação Gerencial, Estrutura de Dados, Arquitetura e Organização de Dados.
+
+---
+
+## Além do código
+
+A tecnologia não é minha única forma de expressão. Também atuo com edição de vídeo e criação de conceitos artísticos utilizando IA, explorando temas como:
+
+* RPGs de mesa, jogos digitais e construção de universos (*worldbuilding*).
+* Cultura audiovisual, narrativa e edição de vídeo.
+* Arte digital e experimentação com novas tecnologias.
 
 ---
 
 # 🇺🇸 English Version
 
-##  About Me
+## About Me
 
-Hello! I'm **Alan Campanhol e Silva**, also known as **AlnZk2**. I'm a second-semester **Information Systems student** at Antonio Meneghetti Faculty (AMF), a technology enthusiast, and a digital creator passionate about software development, creativity, and innovation.
+Hello! I'm **Alan Campanhol e Silva** (**AlnZk2**), a second-semester **Information Systems** student at Antonio Meneghetti Faculty (AMF). I enjoy turning ideas into functional applications by combining software logic, creativity, and audiovisual production.
 
-I enjoy turning ideas into real projects, exploring new technologies, and building solutions that combine functionality and creativity.
-
-My interests go beyond programming, covering web development, automation, video editing, and AI-powered visual creation.
-
-###  What I Do
-
--  **Development:** building projects with Python, JavaScript, and Web technologies.
--  **Chatbots & Automation:** developing interactive tools and experiences, such as BillyBot.
--  **Web Projects:** contributing to digital applications and solutions.
--  **Video Editing:** creating and editing audiovisual content.
--  **Artificial Intelligence:** generating images, visual concepts, and creative experiments with AI.
--  **RPG & Worldbuilding:** creating fictional universes, narratives, and RPG-related projects.
+My work spans across back-end and web development, task automation, video editing, and visual experimentation with Artificial Intelligence.
 
 ---
 
-##  Technologies & Tools
+## Featured Projects
 
-###  Programming Languages & Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,javascript,html,css" />
-</p>
-
-###  Development Tools & Environment
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,virtualbox" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-</p>
-
-###  Video Editing & Design
-
-<p align="left">
-  <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-</p>
-
-###  Artificial Intelligence
-
-<p align="left">
-  <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pavo_AI-5420A5?style=for-the-badge&logoColor=white" />
-</p>
-
----
-
-##  Featured Projects
-
-| Project | Description | Technologies | Repository |
+| Project | Description & Keywords | Technologies | Repository |
 |:---:|---|:---:|:---:|
-|  **WayUp** | Geolocation-based web application that monitors routes, sends proximity alerts, and allows real-time location sharing. | HTML · CSS · JavaScript | [View Repository](https://github.com/DEVAlnZk2/Projeto_WayUp) |
-|  **BillyBot** | Discord chatbot focused on RPGs, featuring NPC simulation and interactive dialogues to enhance tabletop campaigns. | Python | [View Repository](https://github.com/DEVAlnZk2/BillyBot) |
+| **WayUp** | Geolocation-based web application focused on route tracking and safety. Monitors paths in real time, triggers proximity alerts, and enables live location sharing between users.<br><br>**Keywords:** `Geolocation` `Real-Time` `Safety` `Web` | HTML · CSS · JavaScript | [View Repository](https://github.com/DEVAlnZk2/Projeto_WayUp) |
+| **BillyBot** | Discord chatbot designed for tabletop RPG campaigns. Features NPC simulation powered by structured, interactive dialogue trees to enhance narrative immersion.<br><br>**Keywords:** `Automation` `Chatbot` `Discord API` `Dialogue Trees` `RPG` | Python | [View Repository](https://github.com/DEVAlnZk2/BillyBot) |
 
 ---
 
-##  Beyond Coding
+## Events & Hackathons
 
-Technology is not my only form of expression.
-
-I'm also passionate about video editing, AI-generated artwork, digital creativity, RPGs, worldbuilding, and games.
-
-My interests include:
-
--  RPGs and digital games.
--  Audiovisual culture and video editing.
--  Digital art and visual creation.
--  Creative experimentation and emerging technologies.
+* **Hackathon Coderace 2026 — ProCampo Project:** Contributed to the **Back-End** development of *ProCampo*, a web platform built to connect farmers and agricultural workers, operating as a dedicated professional network ("LinkedIn") for agribusiness.
 
 ---
 
-##  Conecte-se comigo | Connect with me
+## Technologies & Tools
+
+* **Languages & Web:** Python, JavaScript, HTML5, CSS3
+* **Environment & Version Control:** GitHub, Visual Studio Code, VirtualBox (Linux/Windows), Ollama
+* **Video Editing & Design:** CapCut, Canva
+* **Artificial Intelligence (Productivity & Art):** ChatGPT, Claude, Gemini, Pavo AI
+
+---
+
+## Education & Core Competencies
+
+**B.Sc. in Information Systems** — *Antonio Meneghetti Faculty (AMF)*
+
+* **1st Semester:** Fundamentals of Information Systems, Algorithm Laboratory, Computational Thinking.
+* **2nd Semester:** Management Information Systems, Data Structures, Data Architecture and Organization.
+
+---
+
+## Beyond Coding
+
+Technology is not my only form of expression. I also work with video editing and AI-assisted visual concept creation, exploring areas such as:
+
+* Tabletop RPGs, digital games, and worldbuilding.
+* Audiovisual culture, storytelling, and video editing.
+* Digital art and creative tech experimentation.
+
+---
+
+## Conecte-se comigo | Connect with me
 
 <p align="center">
   <a href="https://www.instagram.com/dev.alnzk2/" target="_blank">
