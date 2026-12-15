@@ -28,7 +28,7 @@
 
 ## Sobre mim
 
-Olá! Sou **Alan Campanhol e Silva** (**AlnZk2**), estudante do 2° semestre de **Sistemas de Informação** na Antonio Meneghetti Faculdade (AMF). Sou apaixonado por transformar ideias em aplicações funcionais, unindo lógica de programação, criatividade e produção audiovisual.
+Olá! Sou **Alan Campanhol e Silva** (**AlnZk2**), estudante do 3° semestre de **Sistemas de Informação** na Antonio Meneghetti Faculdade (AMF). Sou apaixonado por transformar ideias em aplicações funcionais, unindo lógica de programação, criatividade e produção audiovisual.
 
 Minha atuação transita entre o desenvolvimento back-end e web, automação de tarefas, edição de vídeo e experimentações visuais com Inteligência Artificial.
 
@@ -82,7 +82,7 @@ A tecnologia não é minha única forma de expressão. Também atuo com edição
 
 ## About Me
 
-Hello! I'm **Alan Campanhol e Silva** (**AlnZk2**), a second-semester **Information Systems** student at Antonio Meneghetti Faculty (AMF). I enjoy turning ideas into functional applications by combining software logic, creativity, and audiovisual production.
+Hello! I'm **Alan Campanhol e Silva** (**AlnZk2**), a third-semester **Information Systems** student at Antonio Meneghetti Faculty (AMF). I enjoy turning ideas into functional applications by combining software logic, creativity, and audiovisual production.
 
 My work spans across back-end and web development, task automation, video editing, and visual experimentation with Artificial Intelligence.
 
